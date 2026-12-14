@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-14T20:11:01",
+  "os": "Windows-11-10.0.26200-SP0",
+  "arch": "AMD64",
+  "logical_cores": 20,
+  "compiler": "g++ (Rev11, Built by MSYS2 project) 15.2.0",
+  "compile_flags": {
+    "main": "-std=c++17 -O2",
+    "extra_experiment": "-std=c++17 -O0"
+  },
+  "python": "CPython 3.14.5",
+  "python_path": "C:\\Users\\Muzaffer\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+  "memory_method": "Windows GetProcessMemoryInfo PeakWorkingSetSize + GetProcessTimes",
+  "bytecode_cache": "enabled (PYTHONDONTWRITEBYTECODE removed for child processes)",
+  "cpu": "13th Gen Intel(R) Core(TM) i7-13650HX",
+  "ram_gb": 31.6,
+  "physical_cores": 14,
+  "charger_connected": true,
+  "n_values": {
+    "all_configs": [
+      0,
+      10000,
+      50000,
+      100000,
+      500000,
+      1000000
+    ],
+    "cpp_O2_only": [
+      5000000,
+      10000000
+    ]
+  },
+  "repeats": 3,
+  "warmup": "1 unrecorded run before each (config, N) series",
+  "quick_mode": false,
+  "total_minutes": 7.2,
+  "finished": "2026-12-14T20:18:13"
+}

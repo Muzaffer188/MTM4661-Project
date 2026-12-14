@@ -1,0 +1,10 @@
+target,rep,time_ms
+C++ -O0,1,1287.7
+C++ -O0,2,1287.2
+C++ -O0,3,1285.7
+C++ -O2,1,1386.3
+C++ -O2,2,1386.7
+C++ -O2,3,1384.8
+Python bytecode (compile),1,6.31
+Python bytecode (compile),2,6.04
+Python bytecode (compile),3,6.26

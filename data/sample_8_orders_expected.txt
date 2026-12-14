@@ -1,0 +1,7 @@
+TRADE buyer=2 seller=4 price=10050 quantity=30
+TRADE buyer=3 seller=4 price=10050 quantity=20
+TRADE buyer=6 seller=4 price=10020 quantity=10
+TRADE buyer=6 seller=5 price=10100 quantity=20
+TRADE buyer=1 seller=7 price=10000 quantity=50
+TRADE buyer=8 seller=5 price=10100 quantity=20
+trades=6 volume=150 remaining_bids=1 remaining_asks=0

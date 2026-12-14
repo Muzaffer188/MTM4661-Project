@@ -1,0 +1,29 @@
+SAME  data/sample_8_orders.csv  [Python]  C++={'N': '8', 'trades': '6', 'volume': '150', 'remaining_bids': '1', 'remaining_asks': '0'}  Py={'N': '8', 'trades': '6', 'volume': '150', 'remaining_bids': '1', 'remaining_asks': '0'}
+SAME  data/sample_8_orders.csv  [Python --slots]  C++={'N': '8', 'trades': '6', 'volume': '150', 'remaining_bids': '1', 'remaining_asks': '0'}  Py={'N': '8', 'trades': '6', 'volume': '150', 'remaining_bids': '1', 'remaining_asks': '0'}
+SAME  data/sample_8_orders.csv  [Python --lt]  C++={'N': '8', 'trades': '6', 'volume': '150', 'remaining_bids': '1', 'remaining_asks': '0'}  Py={'N': '8', 'trades': '6', 'volume': '150', 'remaining_bids': '1', 'remaining_asks': '0'}
+SAME  data/sample_8_orders.csv  [Python --slots --lt]  C++={'N': '8', 'trades': '6', 'volume': '150', 'remaining_bids': '1', 'remaining_asks': '0'}  Py={'N': '8', 'trades': '6', 'volume': '150', 'remaining_bids': '1', 'remaining_asks': '0'}
+SAME  C:\Users\Muzaffer\Downloads\emir-eslestirme\MTM4661-Project\benchmark\inputs\orders_10000.csv  [Python]  C++={'N': '10000', 'trades': '8551', 'volume': '219271', 'remaining_bids': '704', 'remaining_asks': '659'}  Py={'N': '10000', 'trades': '8551', 'volume': '219271', 'remaining_bids': '704', 'remaining_asks': '659'}
+SAME  C:\Users\Muzaffer\Downloads\emir-eslestirme\MTM4661-Project\benchmark\inputs\orders_10000.csv  [Python --slots]  C++={'N': '10000', 'trades': '8551', 'volume': '219271', 'remaining_bids': '704', 'remaining_asks': '659'}  Py={'N': '10000', 'trades': '8551', 'volume': '219271', 'remaining_bids': '704', 'remaining_asks': '659'}
+SAME  C:\Users\Muzaffer\Downloads\emir-eslestirme\MTM4661-Project\benchmark\inputs\orders_10000.csv  [Python --lt]  C++={'N': '10000', 'trades': '8551', 'volume': '219271', 'remaining_bids': '704', 'remaining_asks': '659'}  Py={'N': '10000', 'trades': '8551', 'volume': '219271', 'remaining_bids': '704', 'remaining_asks': '659'}
+SAME  C:\Users\Muzaffer\Downloads\emir-eslestirme\MTM4661-Project\benchmark\inputs\orders_10000.csv  [Python --slots --lt]  C++={'N': '10000', 'trades': '8551', 'volume': '219271', 'remaining_bids': '704', 'remaining_asks': '659'}  Py={'N': '10000', 'trades': '8551', 'volume': '219271', 'remaining_bids': '704', 'remaining_asks': '659'}
+SAME  C:\Users\Muzaffer\Downloads\emir-eslestirme\MTM4661-Project\benchmark\inputs\orders_50000.csv  [Python]  C++={'N': '50000', 'trades': '42713', 'volume': '1091797', 'remaining_bids': '3563', 'remaining_asks': '3279'}  Py={'N': '50000', 'trades': '42713', 'volume': '1091797', 'remaining_bids': '3563', 'remaining_asks': '3279'}
+SAME  C:\Users\Muzaffer\Downloads\emir-eslestirme\MTM4661-Project\benchmark\inputs\orders_50000.csv  [Python --slots]  C++={'N': '50000', 'trades': '42713', 'volume': '1091797', 'remaining_bids': '3563', 'remaining_asks': '3279'}  Py={'N': '50000', 'trades': '42713', 'volume': '1091797', 'remaining_bids': '3563', 'remaining_asks': '3279'}
+SAME  C:\Users\Muzaffer\Downloads\emir-eslestirme\MTM4661-Project\benchmark\inputs\orders_50000.csv  [Python --lt]  C++={'N': '50000', 'trades': '42713', 'volume': '1091797', 'remaining_bids': '3563', 'remaining_asks': '3279'}  Py={'N': '50000', 'trades': '42713', 'volume': '1091797', 'remaining_bids': '3563', 'remaining_asks': '3279'}
+SAME  C:\Users\Muzaffer\Downloads\emir-eslestirme\MTM4661-Project\benchmark\inputs\orders_50000.csv  [Python --slots --lt]  C++={'N': '50000', 'trades': '42713', 'volume': '1091797', 'remaining_bids': '3563', 'remaining_asks': '3279'}  Py={'N': '50000', 'trades': '42713', 'volume': '1091797', 'remaining_bids': '3563', 'remaining_asks': '3279'}
+SAME  C:\Users\Muzaffer\Downloads\emir-eslestirme\MTM4661-Project\benchmark\inputs\orders_100000.csv  [Python]  C++={'N': '100000', 'trades': '85122', 'volume': '2175048', 'remaining_bids': '7141', 'remaining_asks': '6814'}  Py={'N': '100000', 'trades': '85122', 'volume': '2175048', 'remaining_bids': '7141', 'remaining_asks': '6814'}
+SAME  C:\Users\Muzaffer\Downloads\emir-eslestirme\MTM4661-Project\benchmark\inputs\orders_100000.csv  [Python --slots]  C++={'N': '100000', 'trades': '85122', 'volume': '2175048', 'remaining_bids': '7141', 'remaining_asks': '6814'}  Py={'N': '100000', 'trades': '85122', 'volume': '2175048', 'remaining_bids': '7141', 'remaining_asks': '6814'}
+SAME  C:\Users\Muzaffer\Downloads\emir-eslestirme\MTM4661-Project\benchmark\inputs\orders_100000.csv  [Python --lt]  C++={'N': '100000', 'trades': '85122', 'volume': '2175048', 'remaining_bids': '7141', 'remaining_asks': '6814'}  Py={'N': '100000', 'trades': '85122', 'volume': '2175048', 'remaining_bids': '7141', 'remaining_asks': '6814'}
+SAME  C:\Users\Muzaffer\Downloads\emir-eslestirme\MTM4661-Project\benchmark\inputs\orders_100000.csv  [Python --slots --lt]  C++={'N': '100000', 'trades': '85122', 'volume': '2175048', 'remaining_bids': '7141', 'remaining_asks': '6814'}  Py={'N': '100000', 'trades': '85122', 'volume': '2175048', 'remaining_bids': '7141', 'remaining_asks': '6814'}
+Result: passed, measurement can start
+
+Hand-solved 8-order sample: SAME
+
+Consistency of all configurations in the measurement runs (per N):
+  N=0: SAME
+  N=10000: SAME
+  N=50000: SAME
+  N=100000: SAME
+  N=500000: SAME
+  N=1000000: SAME
+  N=5000000: SAME
+  N=10000000: SAME
